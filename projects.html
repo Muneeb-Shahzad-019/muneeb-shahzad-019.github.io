@@ -7,31 +7,40 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header>
-      <h1>Project Index</h1>
+    <header class="site-header">
+      <p class="eyebrow">Selected work</p>
+      <h1>Projects</h1>
+      <p class="role">A few things I have built and learned from</p>
     </header>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="index.html">About me</a></li>
-        <li><a href="project.html">Featured project</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="project.html">Ingredo case study</a></li>
       </ul>
     </nav>
 
     <main>
-      <h2>Work featured on this site</h2>
-      <p>This page is a quick directory. Open a project to read its details and what I learned while building it.</p>
-      <ul>
-        <li>
-          <a href="project.html">My First Website</a>
-          <p>A multi-page personal site built with HTML and CSS.</p>
-        </li>
-      </ul>
+      <section class="project-grid" aria-label="Project list">
+        <article class="project-card project-card-primary">
+          <p class="eyebrow">Full-stack | MERN</p>
+          <h2>Ingredo</h2>
+          <p>A recipe recommendation app that turns the ingredients you have into ideas for what to cook.</p>
+          <a class="text-link" href="project.html">Read the Ingredo case study</a>
+        </article>
+
+        <article class="project-card project-card-secondary">
+          <p class="eyebrow">HTML | CSS | GitHub Pages</p>
+          <h2>Personal portfolio</h2>
+          <p>This responsive site introduces me and brings my QA experience, development work, and interests together.</p>
+          <a class="text-link" href="index.html">Visit the about page</a>
+        </article>
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2023 Muneeb Shahzad. All rights reserved.</p>
+    <footer class="site-footer">
+      <p>&copy; 2026 Muneeb Shahzad</p>
     </footer>
   </body>
 </html>

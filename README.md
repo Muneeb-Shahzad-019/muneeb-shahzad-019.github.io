@@ -1,12 +1,20 @@
 # Muneeb Shahzad's Portfolio
 
-This is my personal website, built with HTML and CSS. It introduces me, shares what I am learning, and includes a write-up of my first website project.
+My personal portfolio introduces me as an SQA Engineer and MERN Stack Developer in Lahore, Pakistan. It shares a little about my background and interests, plus a project I built.
 
 ## Pages
 
-- [About me](index.html) — a little about me, what I am learning, and what I enjoy.
-- [Projects](projects.html) — an index of the work featured on this site.
-- [Featured project](project.html) — a closer look at how I built my first website.
+- [About me](index.html) — my background, interests, and approach to quality and development.
+- [Projects](projects.html) — a directory of my portfolio site and Ingredo.
+- [Ingredo case study](project.html) — how I built a recipe recommendation app around the ingredients someone already has.
+
+## How I built it
+
+I wrote the pages in semantic HTML and used one shared `styles.css` file for the colors, layout, navigation, and responsive behavior. The site is served from GitHub Pages, and its portrait photo is stored in `images/`. I used Git and GitHub to save and publish updates.
+
+## What I would improve next
+
+I would add more project write-ups, link to a live Ingredo demo when one is available, and keep improving keyboard accessibility and mobile layouts as I learn.
 
 ## Live site
 

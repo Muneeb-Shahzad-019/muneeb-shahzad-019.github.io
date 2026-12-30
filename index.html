@@ -3,45 +3,63 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
-    <title>About me</title>
+    <title>About me | Muneeb Shahzad</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-
-    <header>
+    <header class="site-header">
+      <p class="eyebrow">Software quality assurance | Web development</p>
       <h1>Muneeb Shahzad</h1>
+      <p class="role">SQA Engineer | MERN Stack Developer</p>
     </header>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
-        <li><a href="index.html">About me</a></li>
-        <li><a href="project.html">Featured project</a></li>
+        <li><a href="index.html" aria-current="page">About me</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="project.html">Ingredo case study</a></li>
       </ul>
     </nav>
 
     <main>
-      <h2>What I am learning</h2>
+      <section class="intro-card">
+        <div class="intro-copy">
+          <p class="eyebrow">Hello from Lahore, Pakistan</p>
+          <p class="intro-lead">I build and test web experiences, with an eye for the small details that make software reliable and easy to use.</p>
+          <p>My work brings together software quality assurance and MERN Stack development. I enjoy understanding a product from both sides: checking how it behaves and building features of my own.</p>
+          <p>Outside work and study, I enjoy reading, exploring new tools, and making small side projects.</p>
+          <p class="action-links">
+            <a class="button-link" href="projects.html">Explore my projects</a>
+            <a class="text-link" href="https://www.linkedin.com/in/muneeb-shahzad1/">LinkedIn profile</a>
+          </p>
+        </div>
+        <img class="portrait" src="images/Muhammad Muneeb Shahzad Image.jpg" alt="Portrait of Muneeb Shahzad">
+      </section>
 
-    <p>I am learning web fundamentals, quality assurance workflows, and how to build clean pages with <a href="https://developer.mozilla.org/">MDN Web Docs</a>.</p>
+      <section class="section-block">
+        <p class="eyebrow">A little about my path</p>
+        <h2>From customer support to software quality</h2>
+        <p>Before moving into software QA, I worked in customer support and helped lead a six-person chat team. That experience taught me to listen closely, communicate clearly, and look at problems from the user's point of view.</p>
+      </section>
 
-    <ul>
-      <li>HTML structure and semantic tags</li>
-      <li>Accessibility and link clarity</li>
-      <li>Manual and automated testing</li>
-    </ul>
-
-    <img src="images/person.jpeg" alt="A photo of Muneeb Shahzad">
-
-    <h2>In my free time</h2>
-
-    <p>I enjoy reading, exploring new tools, and practicing small side projects at my own pace.</p>   
-
+      <section class="section-block">
+        <p class="eyebrow">What I do</p>
+        <h2>Quality-minded, builder-focused</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Testing and quality</h3>
+            <p>I design and run functional and regression tests, validate REST APIs with Postman, automate browser checks with Playwright, and explore performance with JMeter.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Web development</h3>
+            <p>I build with JavaScript and the MERN stack: MongoDB, Express, React, and Node.js. My current project, Ingredo, turns available ingredients into recipe ideas.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2023 Muneeb Shahzad. All rights reserved.</p>
+    <footer class="site-footer">
+      <p>&copy; 2026 Muneeb Shahzad</p>
     </footer>
-  
   </body>
 </html>

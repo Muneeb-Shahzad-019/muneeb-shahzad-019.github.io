@@ -1,41 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Featured Project | Muneeb Shahzad</title>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Ingredo | Muneeb Shahzad</title>
     <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-    <header>
-        <h1>My First Website</h1>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="eyebrow">Featured project | MERN stack</p>
+      <h1>Ingredo</h1>
+      <p class="role">Cook with what you have</p>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">About me</a></li>
-            <li><a href="project.html">Featured project</a></li>
-            <li><a href="projects.html">Projects</a></li>
-        </ul>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">About me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="project.html" aria-current="page">Ingredo case study</a></li>
+      </ul>
     </nav>
 
     <main>
-        <h2>Project overview</h2>
-        <p>I made this website to introduce myself and share what I am learning about building for the web.</p>
+      <section class="case-study">
+        <p class="eyebrow">The idea</p>
+        <h2>Start with the ingredients you already have</h2>
+        <p>Ingredo is a recipe recommendation app I built to help people decide what to cook from ingredients on hand. Add available ingredients and the app suggests recipes that can be made with them.</p>
+      </section>
 
-        <h2>What I built</h2>
-        <p>The site has an about page, a project index, and this project write-up. I used HTML for the page structure and CSS to style the shared navigation and page layout.</p>
+      <section class="section-block">
+        <p class="eyebrow">How it works</p>
+        <h2>A full-stack recipe experience</h2>
+        <p>I built a responsive React interface, REST APIs with Express and Node.js, and MongoDB storage for recipe and ingredient data. The project gave me practice connecting a user-facing flow to backend logic and persisted data.</p>
+      </section>
 
-        <h2>What I am learning</h2>
-        <p>While making it, I practiced clear links between pages, accessible image text, and a layout that adapts to smaller screens. I am continuing to improve the content and the way I organize each page.</p>
-
-        <p><a href="projects.html">Back to the project index</a></p>
+      <section class="section-block">
+        <p class="eyebrow">My focus</p>
+        <h2>Useful, reliable interactions</h2>
+        <p>I focused on making the ingredient-to-recipe flow straightforward and keeping the interface usable on different screen sizes. My QA background also shapes how I think about validating requests, responses, and edge cases.</p>
+        <a class="button-link" href="projects.html">Back to the project index</a>
+      </section>
     </main>
 
-    <footer>
-        <p>&copy; 2023 Muneeb Shahzad. All rights reserved.</p>
+    <footer class="site-footer">
+      <p>&copy; 2026 Muneeb Shahzad</p>
     </footer>
-    
-</body>
+  </body>
 </html>
