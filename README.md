@@ -5,7 +5,7 @@ My personal portfolio introduces me as an SQA Engineer and MERN Stack Developer 
 ## Pages
 
 - [About me](index.html) — my background, interests, and approach to quality and development.
-- [Projects](projects.html) — a directory of my portfolio site and Ingredo.
+- [Projects](projects.html) — a directory of Ingredo, my portfolio site, and C++ practice programs.
 - [Ingredo case study](project.html) — how I built a recipe recommendation app around the ingredients someone already has.
 
 ## How I built it
